@@ -436,7 +436,7 @@ class Envaluation:
 
     def envaluate(self):
         
-        if self.llm in ["llama3-70b-8192", "mixtral-8x7b-32768"]:
+        if self.llm in ["llama-3.1-70b-versatile", "mixtral-8x7b-32768"]:
             client = Groq(
                     api_key=os.environ["GROQ_API_KEY"],
                 )
